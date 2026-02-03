@@ -1,0 +1,63 @@
+# =========================
+# Vivado generated files
+# =========================
+
+# Project cache / runs
+*.jou
+*.log
+*.str
+*.tmp
+*.backup
+*.debug
+*.pid
+*.zip
+
+# Build directories
+.ip_user_files/
+Xil/
+.vivado/
+.cache/
+.hw/
+.runs/
+.sim/
+.gen/
+
+# IP catalog
+.ipdefs/
+.ip_user_files/
+
+# SDK / Vitis
+.sdk/
+.vitis/
+
+# Webtalk
+webtalk.log
+webtalk.jou
+usage_statistics_webtalk.html
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor junk
+.vscode/
+.idea/
+*.swp
+*~
+
+# Simulation waves
+*.wdb
+*.wcfg
+
+# Windows executables
+*.exe
+
+
+*.pdf
+# =========================
+# KEEP THESE (do NOT ignore)
+# =========================
+# *.v
+# *.sv
+# *.xdc
+# *.xpr
