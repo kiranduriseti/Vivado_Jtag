@@ -161,7 +161,10 @@
             "value": "1"
           },
           "C_NUM_TRANSFER_BITS": {
-            "value": "16"
+            "value": "32"
+          },
+          "C_SCK_RATIO": {
+            "value": "8"
           },
           "C_XIP_MODE": {
             "value": "0"
